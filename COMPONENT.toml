@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-mintbackup"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "Mint-inspired backup: manifest-based file backup sets, snapshot create/list/verify, and retention pruning"
@@ -12,6 +12,6 @@ provides = ["sigmaos-mintbackup"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "cargo test: 17 tests (manifest lifecycle, tamper/missing detection, restore, prune, CLI failure paths); clippy -D warnings and fmt clean"
+next_milestone = "Compression, remote destinations, and scheduled snapshot policies"
