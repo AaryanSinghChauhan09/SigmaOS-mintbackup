@@ -34,3 +34,16 @@ size + SHA-256. File-level only — no filesystem snapshots.
 
 Compression, remote/encrypted destinations, and scheduled snapshot
 policies (ties into SigmaOS-mintupdate's lifecycle model).
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** Compression, remote destinations, and scheduled snapshot policies
+- **Test evidence:** cargo test: 17 tests (manifest lifecycle, tamper/missing detection, restore, prune, CLI failure paths); clippy -D warnings and fmt clean
+- Declared next milestone: Compression, remote destinations, and scheduled snapshot policies
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
