@@ -1,0 +1,1 @@
+**SigmaOS-mintbackup** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-mintbackup) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-mintbackup/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
