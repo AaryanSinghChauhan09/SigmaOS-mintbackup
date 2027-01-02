@@ -1,6 +1,7 @@
 ## SigmaOS-mintbackup
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-mintbackup — Development Plan
 - [MINTBACKUP_Wiki](MINTBACKUP_Wiki.md) — SigmaOS-mintbackup Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-mintbackup — Regression Matrix
 - [SIGMAOS-MINTBACKUP_Wiki](SIGMAOS-MINTBACKUP_Wiki.md) — SigmaOS-SigmaOS-mintbackup Component Wiki
